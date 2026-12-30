@@ -24,14 +24,14 @@ On **[spacetheme.net/artworks](https://spacetheme.net/artworks)** you enter your
 
 1. Enter your SteamID64, profile link or custom URL name and click **Load games**. Your game details have to be public (Steam → Profile → Edit Profile → Privacy Settings).
 2. All your games with an artwork are selected; remove the ones you don't want and click **Download**.
-3. Extract `grid.zip` into `Steam/userdata/<your-account-id>/config/grid` ([find your account ID](https://noxy.netlify.app/tools/fetchsteam); create the `grid` folder if it doesn't exist) and restart Steam.
+3. Extract `grid.zip` into the grid folder shown above your games (`Steam/userdata/<your-account-id>/config/grid`; create the `grid` folder if it doesn't exist) and restart Steam.
 
 This is a one-time download: there are no automatic updates and no color options, and new artworks need a new download. For automatic updates and colors, use the plugin.
 
 ### Complete pack (without Millennium)
 
 1. Download `grid.zip` with every artwork from the [latest release](https://github.com/SpaceTheme/Steam-Custom-Artworks/releases/latest).
-2. Open `Steam/userdata/<your-account-id>/config/` ([find your account ID](https://noxy.netlify.app/tools/fetchsteam)). There is only one folder if you use one Steam account.
+2. Open `Steam/userdata/<your-account-id>/config/` ([find your folder](https://steamvaults.org/tools/steam-folder-finder)). There is only one folder if you use one Steam account.
 3. Create a folder named `grid` if it doesn't exist yet.
 4. Extract `grid.zip` into the `grid` folder. If the files end up in `grid/grid/`, move them up into the first `grid` folder.
 5. Delete `grid.zip` and restart Steam.
